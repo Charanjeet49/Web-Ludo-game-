@@ -1,0 +1,5 @@
+{
+  "name": "React Ludo Game",
+  "description": "A classic Ludo board game built with React and Tailwind CSS. Supports 2-4 players, featuring dice rolling, piece movement, capturing opponents, and a race to the home base.",
+  "requestFramePermissions": []
+}
